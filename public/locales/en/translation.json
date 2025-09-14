@@ -1,0 +1,24 @@
+{
+  "Example":{
+    "1": "Dashboard",
+		"2": "Orders",
+		"3": "Products",
+		"4": "Other",
+		"5": "Products",
+		"6": "Add product",
+		"7": "Product",
+		"8": "Discount",
+		"9": "Category",
+		"10": "Price",
+		"11": "Actions",
+		"12": "Sales",
+		"13": "Cost",
+		"14": "Profit",
+		"15": "Recent Transactions",
+		"16": "Top Products by Units Sold",
+		"17": "Categories",
+		"18": "Brands",
+		"19": "Subcategory",
+		"20": "Add category"
+  }
+}
